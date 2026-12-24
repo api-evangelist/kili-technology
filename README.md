@@ -74,7 +74,7 @@ Everything profiled for Kili Technology is published on APIs.io rather than in t
 
 ### APIs (1)
 
-- [Kili Technology Graph QL API](https://apis.io/apis/kili-technology/kili-technology-graph-ql-api/) — The Graph QL API from Kili Technology — 1 operation(s) for graph ql.
+- [Kili Technology Graph QL API](https://apis.io/apis/kili-technology/kili-technology-graph-ql-api/) — The Graph QL API from Kili Technology, for graph ql.
 
 ### Published properties
 
@@ -104,6 +104,19 @@ Which operations an agent can call, which act, and which need a human in the loo
 
 - [Kili Technology Agentic Access](https://apis.io/agentic-access/kili-technology/kili-technology-agentic-access/)
 
+#### JSON Schema (2)
+
+The data models the API reads and writes.
+
+- [GraphQLRequest](https://apis.io/schemas/kili-technology/kili-technology-graph-qlrequest/)
+- [GraphQLResponse](https://apis.io/schemas/kili-technology/kili-technology-graph-qlresponse/)
+
+#### JSON-LD (1)
+
+Linked-data contexts for the provider's vocabulary.
+
+- [Kili Technology Context](https://apis.io/jsonld/kili-technology/kili-technology-context/)
+
 #### Collections (2)
 
 Postman and Open Collection request collections.
@@ -111,11 +124,12 @@ Postman and Open Collection request collections.
 - [Kili Technology GraphQL API](https://apis.io/collections/kili-technology/open-kili-technology/)
 - [Kili Technology GraphQL API](https://apis.io/collections/kili-technology/open-kili-technology-graphql-api/)
 
-#### Governance rules (1)
+#### Governance rules (2)
 
 Spectral rulesets for the provider's contracts.
 
 - [Kili Technology — asyncapi rules](https://apis.io/rules/kili-technology/kili-technology-asyncapi-spectral-rules/)
+- [Kili Technology API Rules](https://apis.io/rules/kili-technology/kili-technology-rules/)
 
 #### Security (3)
 
@@ -149,24 +163,29 @@ Links to the company's own pages. This repository publishes no copy of their spe
 
 - [Website](https://kili-technology.com)
 - [Documentation](https://docs.kili-technology.com)
+- [Getting started](https://docs.kili-technology.com/docs/getting-started-with-kili)
 - [Pricing](https://kili-technology.com/pricing)
+- [Changelog](https://docs.kili-technology.com/changelog)
 - [Blog](https://kili-technology.com/blog/rss.xml)
+- [Terms of service](https://kili-technology.com/legal-notice)
+- [Privacy policy](https://kili-technology.com/privacy-policy)
 - [GitHub](https://github.com/kili-technology)
+- [Status](https://status.kili-technology.com/)
 
 ## API Evangelist rating
 
-**Kin Score 39.0** — thin · rubric 0.24.0 · scored 2026-10-17
+**Kin Score 38.3** — thin · rubric 0.30.0 · scored 2026-12-05
 
 | Facet | Score |
 |---|---|
 | Discoverability | 66.1 |
 | Contract quality | 62.1 |
 | Contract governance | 13.6 |
-| Operational transparency | 10.5 |
-| Developer ergonomics | 22.6 |
-| Access clarity | 50.0 |
+| Operational transparency | 11.9 |
+| Developer ergonomics | 27.4 |
+| Access clarity | 44.7 |
 
-**Agent readiness 24.0** — agent-aware
+**Agent readiness 23.5** — agent-aware
 
 | Agent-readiness dimension | Result |
 |---|---|
@@ -179,7 +198,7 @@ Links to the company's own pages. This repository publishes no copy of their spe
 | Error Semantics | — |
 | OpenAPI Examples | verified |
 | Rate Limit Signal | derived (partial credit) |
-| Event Surface Described | derived (partial credit) |
+| Event Surface Described | verified |
 | Agent Skills | — |
 | Well Known Catalog | — |
 | Consent Identity | — |
@@ -189,8 +208,15 @@ Links to the company's own pages. This repository publishes no copy of their spe
 | Protected Resource Metadata | — |
 | Dynamic Client Registration | — |
 | Agentic Commerce | — |
+| Pagination Ratio | na |
+| Operation Distinctiveness | na |
+| MCP Tool Quality | na |
+| Onboarding Descriptor | — |
+| Dns Aid Index | na |
+| Markdown Negotiation | na |
+| Unattended Agent Grants | na |
 
-**Regulatory alignment 15.5** — Horizontal (data, software, accessibility, platform)
+**Regulatory alignment 10.0** — Horizontal (data, software, accessibility, platform)
 
 The rubric is published at [github.com/api-evangelist/kin-score](https://github.com/api-evangelist/kin-score). The per-check breakdown behind these numbers — which checks were earned, partial or missed — along with score history and how this provider compares to its peers, is available at [apis.io/providers/kili-technology/](https://apis.io/providers/kili-technology/).
 
